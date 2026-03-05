@@ -10,19 +10,14 @@
 body {
     background-image: url("./imgs/bodbag.jpg");
     background-size: cover;
-    /* makes the image cover the entire element */
-    background-position: center;
-    /* keeps it centered */
-    width: 100%;
-    /* ensures the element itself spans full width */
-    height: 100vh;
 
-    /* optional: makes it fill the viewport height */
+
 }
 
 
 .card {
     width: 90%;
+    opacity: 0.9;
     max-width: 470px;
     border-radius: 20px;
     background: linear-gradient(135deg, #00feba, #5b548a);
