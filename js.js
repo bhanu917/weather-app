@@ -9,9 +9,10 @@ async function checkweather(city) {
         document.querySelector(".error").style.display = "block";
         document.querySelector(".weather").style.display = "none";
 
-    } else
+    } else {
 
         var data = await response.json();
+    }
     //  console.log(data); 
 
     document.querySelector(".city").innerHTML = data.name;
