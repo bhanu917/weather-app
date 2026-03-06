@@ -13,14 +13,14 @@ async function checkweather(city) {
 
         var data = await response.json();
     }
-    //  console.log(data); 
+    console.log(data);
 
     document.querySelector(".city").innerHTML = data.name;
     document.querySelector(".temp").innerHTML = Math.round(data.main.temp) + "°c";
     document.querySelector(".humidity").innerHTML = data.main.humidity + "%";
     document.querySelector(".wind").innerHTML = data.wind.speed + " km/h";
     if (data.weather[0].main == "Clouds") {
-        weathericon.src = "./imgs/cloud.png"
+        weathericon.src = "./imgs/clouds.png"
     }
     else if (data.weather[0].main == "Clear") {
         weathericon.src = "./imgs/clear.png"

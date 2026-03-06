@@ -6,13 +6,14 @@
 }
 
 
-
 body {
-    background-image: url("./imgs/bodbag.jpg");
+    /* background-image: url("./imgs/bodbag.jpg");
     background-size: cover;
-
-
+    background-repeat: no-repeat;
+    background-position: center; */
+    background: linear-gradient(270deg, #351dcf, #855b57);
 }
+
 
 
 .card {
@@ -21,7 +22,7 @@ body {
     max-width: 470px;
     border-radius: 20px;
     background: linear-gradient(135deg, #00feba, #5b548a);
-    color: #595656;
+    color: #d6cccc;
     margin: 100px auto 0;
     padding: 40px 35px;
     text-align: center;
@@ -116,4 +117,24 @@ body {
     margin-top: 10px;
     display: none;
 
+}
+
+@media (max-width:450px) {
+    .search {
+        display: grid;
+        grid-template-columns: 100%;
+    }
+
+    .search button {
+        margin-left: 40%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .details {
+        padding: 0;
+        column-gap: 20px;
+    }
 }
